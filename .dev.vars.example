@@ -1,0 +1,4 @@
+# Local Cloudflare Wrangler development secrets (.dev.vars — NEVER commit real values)
+# In production, store these with `npx wrangler secret put <NAME>`
+ADMIN_USERNAME=
+ADMIN_PASSWORD=

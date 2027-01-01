@@ -1,0 +1,22 @@
+name = "cloudflare-url-shortener"
+main = "worker/index.js"
+compatibility_date = "2027-01-01"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cloudflare-url-shortener"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+# Store ADMIN_USERNAME and ADMIN_PASSWORD with `npx wrangler secret put`.
+
+# Optional custom domain routing (uncomment and configure your zone):
+# routes = [
+#   { pattern = "s.example.com/*", zone_name = "example.com" }
+# ]
